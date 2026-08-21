@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>จากเยื่อสู่โรงงาน — เส้นทางลูกค้าอุตสาหกรรมเยื่อและกระดาษ</title>
+<meta name="description" content="แผนที่เส้นทางลูกค้า (User Journey Map) อุตสาหกรรมเยื่อและกระดาษ ตั้งแต่ค้นหาซัพพลายเออร์จนถึงสั่งซื้อซ้ำ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Taviraj:wght@300;400;500;600&family=Sarabun:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- paper roll progress indicator -->
+  <div class="roll-progress" aria-hidden="true">
+    <div class="roll-progress__fill" id="rollFill"></div>
+    <div class="roll-progress__tear" id="rollTear"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand__mark">P&amp;P</span>
+      <span class="brand__text">เส้นทางลูกค้า<br>เยื่อและกระดาษ</span>
+    </div>
+    <nav class="stage-nav" id="stageNav" aria-label="ขั้นตอนการเดินทางของลูกค้า">
+      <button class="stage-nav__item" data-target="stage-1"><span>01</span>ค้นหาซัพพลายเออร์</button>
+      <button class="stage-nav__item" data-target="stage-2"><span>02</span>ขอตัวอย่าง</button>
+      <button class="stage-nav__item" data-target="stage-3"><span>03</span>สั่งซื้อ</button>
+      <button class="stage-nav__item" data-target="stage-4"><span>04</span>ขนส่ง</button>
+      <button class="stage-nav__item" data-target="stage-5"><span>05</span>ผลิต &amp; ซื้อซ้ำ</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__fiber" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="eyebrow">User Journey Map · อุตสาหกรรมเยื่อและกระดาษ</p>
+        <h1 class="hero__title">จากม้วนเยื่อ<br>สู่สายการผลิต</h1>
+        <p class="hero__subtitle">
+          ก่อนกระดาษหนึ่งม้วนจะถึงโรงงานลูกค้า มันผ่านการตัดสินใจ ความกังวล
+          และความไว้ใจมาหลายขั้น นี่คือเส้นทางของผู้จัดซื้อ — จากวันแรกที่ค้นหาซัพพลายเออร์
+          จนถึงวันที่กลับมาสั่งซื้อซ้ำโดยไม่ลังเล
+        </p>
+        <a href="#stage-1" class="hero__cta">เริ่มดูเส้นทาง <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero__stats" role="list">
+        <div class="hero__stat" role="listitem"><span class="num">5</span><span class="label">ขั้นตอนหลัก</span></div>
+        <div class="hero__stat" role="listitem"><span class="num">6</span><span class="label">จุดที่มีปัญหา</span></div>
+        <div class="hero__stat" role="listitem"><span class="num">1</span><span class="label">เป้าหมาย: ไว้ใจ &amp; ซื้อซ้ำ</span></div>
+      </div>
+    </section>
+
+    <div class="deckle" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0,20 Q30,0 60,20 T120,20 T180,20 T240,20 T300,20 T360,20 T420,20 T480,20 T540,20 T600,20 T660,20 T720,20 T780,20 T840,20 T900,20 T960,20 T1020,20 T1080,20 T1140,20 T1200,20 L1200,40 L0,40 Z"/></svg></div>
+
+    <!-- JOURNEY -->
+    <section class="journey" id="journey">
+
+      <article class="stage" id="stage-1" data-emotion="hope">
+        <div class="stage__frame">
+          <div class="stage__index">
+            <span class="stage__num">01</span>
+            <span class="stage__emotion-icon" data-icon="hope"></span>
+          </div>
+          <div class="stage__body">
+            <p class="stage__eyebrow">ขั้นตอนที่ 1</p>
+            <h2 class="stage__title">ค้นหาซัพพลายเออร์</h2>
+            <p class="stage__emotion-label">ความรู้สึก: สนใจ / มีความหวัง</p>
+
+            <div class="stage__grid">
+              <div class="stage__block">
+                <h3>การกระทำของผู้ใช้งาน</h3>
+                <p>ค้นหาโรงงานเยื่อ/กระดาษที่ได้มาตรฐาน (FSC, ISO) และเช็คประเภทเยื่อที่ต้องการ</p>
+              </div>
+              <div class="stage__block">
+                <h3>จุดสัมผัส</h3>
+                <ul><li>เว็บไซต์บริษัท</li><li>งานแสดงสินค้า</li><li>Digital Catalog</li></ul>
+              </div>
+              <div class="stage__block stage__block--pain">
+                <h3>ปัญหาที่พบ</h3>
+                <p>สเปกกระดาษและมาตรฐานสิ่งแวดล้อมไม่ชัดเจนบนเว็บ</p>
+              </div>
+              <div class="stage__block stage__block--opp">
+                <h3>โอกาสในการพัฒนา</h3>
+                <p>ทำ Catalog ออนไลน์พร้อมระบบกรองสเปกละเอียด</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="deckle deckle--mid" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0,20 Q30,40 60,20 T120,20 T180,20 T240,20 T300,20 T360,20 T420,20 T480,20 T540,20 T600,20 T660,20 T720,20 T780,20 T840,20 T900,20 T960,20 T1020,20 T1080,20 T1140,20 T1200,20 L1200,0 L0,0 Z"/></svg></div>
+
+      <article class="stage" id="stage-2" data-emotion="worry">
+        <div class="stage__frame">
+          <div class="stage__index">
+            <span class="stage__num">02</span>
+            <span class="stage__emotion-icon" data-icon="worry"></span>
+          </div>
+          <div class="stage__body">
+            <p class="stage__eyebrow">ขั้นตอนที่ 2</p>
+            <h2 class="stage__title">ขอตัวอย่าง &amp; ประเมิน</h2>
+            <p class="stage__emotion-label">ความรู้สึก: กังวลเรื่องเวลา-ราคา</p>
+
+            <div class="stage__grid">
+              <div class="stage__block">
+                <h3>การกระทำของผู้ใช้งาน</h3>
+                <p>ขอตัวอย่างกระดาษ (Sample) มาทดสอบสเปก และขอใบเสนอราคา</p>
+              </div>
+              <div class="stage__block">
+                <h3>จุดสัมผัส</h3>
+                <ul><li>พนักงานขาย (Sales)</li><li>พัสดุจัดส่งตัวอย่าง</li><li>ใบเสนอราคา</li></ul>
+              </div>
+              <div class="stage__block stage__block--pain">
+                <h3>ปัญหาที่พบ</h3>
+                <p>จัดส่งตัวอย่างช้า ใบเสนอราคาใช้เวลานานเกินไป</p>
+              </div>
+              <div class="stage__block stage__block--opp">
+                <h3>โอกาสในการพัฒนา</h3>
+                <p>จัดส่ง Sample Kit ด่วน พร้อมระบบเสนอราคาอัตโนมัติ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="deckle deckle--mid" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0,20 Q30,0 60,20 T120,20 T180,20 T240,20 T300,20 T360,20 T420,20 T480,20 T540,20 T600,20 T660,20 T720,20 T780,20 T840,20 T900,20 T960,20 T1020,20 T1080,20 T1140,20 T1200,20 L1200,40 L0,40 Z"/></svg></div>
+
+      <article class="stage" id="stage-3" data-emotion="stress">
+        <div class="stage__frame">
+          <div class="stage__index">
+            <span class="stage__num">03</span>
+            <span class="stage__emotion-icon" data-icon="stress"></span>
+          </div>
+          <div class="stage__body">
+            <p class="stage__eyebrow">ขั้นตอนที่ 3</p>
+            <h2 class="stage__title">สั่งซื้อ &amp; ทำสัญญา</h2>
+            <p class="stage__emotion-label">ความรู้สึก: เครียดเรื่องเงื่อนไข</p>
+
+            <div class="stage__grid">
+              <div class="stage__block">
+                <h3>การกระทำของผู้ใช้งาน</h3>
+                <p>ต่อรองราคา กำหนด MOQ และออกใบสั่งซื้อ (PO)</p>
+              </div>
+              <div class="stage__block">
+                <h3>จุดสัมผัส</h3>
+                <ul><li>สัญญาซื้อขาย</li><li>ระบบจัดซื้อ (ERP)</li><li>เอกสาร PO</li></ul>
+              </div>
+              <div class="stage__block stage__block--pain">
+                <h3>ปัญหาที่พบ</h3>
+                <p>ขั้นต่ำการสั่งผลิต (MOQ) สูง สัญญาซับซ้อน</p>
+              </div>
+              <div class="stage__block stage__block--opp">
+                <h3>โอกาสในการพัฒนา</h3>
+                <p>เพิ่มทางเลือกสั่งผลิตล็อตเล็ก และใช้ E-Contract อนุมัติไว</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="deckle deckle--mid" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0,20 Q30,40 60,20 T120,20 T180,20 T240,20 T300,20 T360,20 T420,20 T480,20 T540,20 T600,20 T660,20 T720,20 T780,20 T840,20 T900,20 T960,20 T1020,20 T1080,20 T1140,20 T1200,20 L1200,0 L0,0 Z"/></svg></div>
+
+      <article class="stage" id="stage-4" data-emotion="pleased">
+        <div class="stage__frame">
+          <div class="stage__index">
+            <span class="stage__num">04</span>
+            <span class="stage__emotion-icon" data-icon="pleased"></span>
+          </div>
+          <div class="stage__body">
+            <p class="stage__eyebrow">ขั้นตอนที่ 4</p>
+            <h2 class="stage__title">ขนส่ง &amp; ตรวจรับ</h2>
+            <p class="stage__emotion-label">ความรู้สึก: พอใจที่ของมาตรงเวลา</p>
+
+            <div class="stage__grid">
+              <div class="stage__block">
+                <h3>การกระทำของผู้ใช้งาน</h3>
+                <p>ตรวจรับม้วนกระดาษ เช็คระดับความชื้น และตรวจเอกสาร COA</p>
+              </div>
+              <div class="stage__block">
+                <h3>จุดสัมผัส</h3>
+                <ul><li>รถขนส่ง</li><li>ใบส่งของ (Delivery Slip)</li><li>ทีม QC ตรวจรับ</li></ul>
+              </div>
+              <div class="stage__block stage__block--pain">
+                <h3>ปัญหาที่พบ</h3>
+                <p>สินค้าเกิดความชื้น/เสียหายระหว่างส่ง ส่งของล่าช้า</p>
+              </div>
+              <div class="stage__block stage__block--opp">
+                <h3>โอกาสในการพัฒนา</h3>
+                <p>ใช้แพ็กเกจกันความชื้นพิเศษ และมีระบบ Tracking ติดตามรถส่ง</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="deckle deckle--mid" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0,20 Q30,0 60,20 T120,20 T180,20 T240,20 T300,20 T360,20 T420,20 T480,20 T540,20 T600,20 T660,20 T720,20 T780,20 T840,20 T900,20 T960,20 T1020,20 T1080,20 T1140,20 T1200,20 L1200,40 L0,40 Z"/></svg></div>
+
+      <article class="stage" id="stage-5" data-emotion="trust">
+        <div class="stage__frame">
+          <div class="stage__index">
+            <span class="stage__num">05</span>
+            <span class="stage__emotion-icon" data-icon="trust"></span>
+          </div>
+          <div class="stage__body">
+            <p class="stage__eyebrow">ขั้นตอนที่ 5</p>
+            <h2 class="stage__title">ผลิต &amp; ซื้อซ้ำ</h2>
+            <p class="stage__emotion-label">ความรู้สึก: ประทับใจ / ไว้ใจ</p>
+
+            <div class="stage__grid">
+              <div class="stage__block">
+                <h3>การกระทำของผู้ใช้งาน</h3>
+                <p>นำกระดาษเข้าสายการผลิต ประเมินคุณภาพ และสั่งซื้อซ้ำ</p>
+              </div>
+              <div class="stage__block">
+                <h3>จุดสัมผัส</h3>
+                <ul><li>เครื่องจักรในโรงงาน</li><li>ทีม Technical Support</li><li>รายงานประเมิน</li></ul>
+              </div>
+              <div class="stage__block stage__block--pain">
+                <h3>ปัญหาที่พบ</h3>
+                <p>คุณภาพเยื่อแต่ละล็อตไม่สม่ำเสมอ ขั้นตอนการเคลมยุ่งยาก</p>
+              </div>
+              <div class="stage__block stage__block--opp">
+                <h3>โอกาสในการพัฒนา</h3>
+                <p>ส่งทีมผู้เชี่ยวชาญเข้าช่วยดูแลหน้างาน และทำระบบสั่งซื้อซ้ำอัตโนมัติ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <div class="deckle" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0,20 Q30,40 60,20 T120,20 T180,20 T240,20 T300,20 T360,20 T420,20 T480,20 T540,20 T600,20 T660,20 T720,20 T780,20 T840,20 T900,20 T960,20 T1020,20 T1080,20 T1140,20 T1200,20 L1200,0 L0,0 Z"/></svg></div>
+
+    <!-- SUMMARY / EMOTION CURVE -->
+    <section class="curve-section">
+      <p class="eyebrow">สรุปเส้นทางความรู้สึก</p>
+      <h2 class="curve-title">อารมณ์ลูกค้าตลอดเส้นทาง</h2>
+      <div class="curve-wrap">
+        <svg class="curve" viewBox="0 0 1000 260" preserveAspectRatio="none" aria-hidden="true">
+          <polyline points="60,150 260,180 460,210 660,110 860,50" />
+          <g class="curve__dots">
+            <circle cx="60" cy="150"></circle>
+            <circle cx="260" cy="180"></circle>
+            <circle cx="460" cy="210"></circle>
+            <circle cx="660" cy="110"></circle>
+            <circle cx="860" cy="50"></circle>
+          </g>
+        </svg>
+        <div class="curve__labels">
+          <span>สนใจ</span><span>กังวล</span><span>เครียด</span><span>พอใจ</span><span>ไว้ใจ</span>
+        </div>
+      </div>
+      <p class="curve__note">
+        จุดต่ำสุดของความรู้สึกอยู่ที่ขั้นตอน “สั่งซื้อ &amp; ทำสัญญา” — เงื่อนไข MOQ และสัญญาที่ซับซ้อน
+        คือจุดที่เสี่ยงต่อการเสียลูกค้ามากที่สุด และเป็นจุดที่ควรลงทุนแก้ไขก่อน
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__row">
+      <p>แผนที่เส้นทางลูกค้า (User Journey Map) — อุตสาหกรรมเยื่อและกระดาษ</p>
+      <p class="footer__credit">67160219 ธนวัฒน์ ไพรินทร์ · Sec 3 &nbsp;/&nbsp; 67160362 ภูตะวัน สมคุณ · Sec 3</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
